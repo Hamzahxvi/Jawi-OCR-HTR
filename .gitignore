@@ -1,0 +1,12 @@
+# Large binary artifacts belong in GitHub Releases (not Git history)
+*.safetensors
+*.mlmodel
+*.zip
+*.tar.gz
+*.png
+*.jpg
+*.jpeg
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
